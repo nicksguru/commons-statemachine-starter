@@ -59,47 +59,46 @@ so `guru.nicks.commons.statemachine.StateMachineAware` lives at
 
 #### `guru.nicks.commons.statemachine` — machine lifecycle helpers
 
-| Class | Purpose |
-|---|---|
-| [StateMachineAware](docs/guru/nicks/commons/statemachine/StateMachineAware.md) | Per-entity machine access: synchronous event processing, state and extended-state reads |
-| [StateMachineGraphVisualizer](docs/guru/nicks/commons/statemachine/StateMachineGraphVisualizer.md) | Renders the transition graph as PNG/SVG/DOT via GraphViz |
-| [StateMachineInMemoryPersister](docs/guru/nicks/commons/statemachine/StateMachineInMemoryPersister.md) | In-memory `StateMachinePersist` storage, for testing purposes only |
-| [StateMachineInMemoryRuntimePersister](docs/guru/nicks/commons/statemachine/StateMachineInMemoryRuntimePersister.md) | In-memory `StateMachineRuntimePersister` for `withPersistence(...)`, testing only |
-| [StateMachineLoggingMonitor](docs/guru/nicks/commons/statemachine/StateMachineLoggingMonitor.md) | `DEBUG` logs of transition and action durations |
-| [StateMachineStartCompletionListener](docs/guru/nicks/commons/statemachine/StateMachineStartCompletionListener.md) | Waits until a machine's asynchronous start completes (state becomes non-null) |
+| Class                                                                                                                | Purpose                                                                                 |
+|----------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|
+| [StateMachineAware](docs/guru/nicks/commons/statemachine/StateMachineAware.md)                                       | Per-entity machine access: synchronous event processing, state and extended-state reads |
+| [StateMachineGraphVisualizer](docs/guru/nicks/commons/statemachine/StateMachineGraphVisualizer.md)                   | Renders the transition graph as PNG/SVG/DOT via GraphViz                                |
+| [StateMachineInMemoryPersister](docs/guru/nicks/commons/statemachine/StateMachineInMemoryPersister.md)               | In-memory `StateMachinePersist` storage, for testing purposes only                      |
+| [StateMachineInMemoryRuntimePersister](docs/guru/nicks/commons/statemachine/StateMachineInMemoryRuntimePersister.md) | In-memory `StateMachineRuntimePersister` for `withPersistence(...)`, testing only       |
+| [StateMachineLoggingMonitor](docs/guru/nicks/commons/statemachine/StateMachineLoggingMonitor.md)                     | `DEBUG` logs of transition and action durations                                         |
+| [StateMachineStartCompletionListener](docs/guru/nicks/commons/statemachine/StateMachineStartCompletionListener.md)   | Waits until a machine's asynchronous start completes (state becomes non-null)           |
 
 #### `guru.nicks.commons.statemachine.action` — actions
 
-| Class | Purpose |
-|---|---|
+| Class                                                                   | Purpose                                                                       |
+|-------------------------------------------------------------------------|-------------------------------------------------------------------------------|
 | [NoOpAction](docs/guru/nicks/commons/statemachine/action/NoOpAction.md) | Placeholder action freeing the error-handler slot in `action(Action, Action)` |
 
 #### `guru.nicks.commons.statemachine.config` — auto-configuration
 
-| Class | Purpose |
-|---|---|
+| Class                                                                                                       | Purpose                                                                                                 |
+|-------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|
 | [CommonsKryoAutoConfiguration](docs/guru/nicks/commons/statemachine/config/CommonsKryoAutoConfiguration.md) | Primary `Kryo` bean with `registrationRequired=false`, fixing 'Class not registered' persistence errors |
 
 #### `guru.nicks.commons.statemachine.domain` — domain helpers
 
-| Class | Purpose |
-|---|---|
-| [ExtendedState](docs/guru/nicks/commons/statemachine/domain/ExtendedState.md) | Typed extended-state variable keys (enums) plus last-exception read/save helpers |
-| [StateMachineException](docs/guru/nicks/commons/statemachine/domain/StateMachineException.md) | Runtime exception thrown when state machine event processing fails |
+| Class                                                                                         | Purpose                                                                          |
+|-----------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
+| [ExtendedState](docs/guru/nicks/commons/statemachine/domain/ExtendedState.md)                 | Typed extended-state variable keys (enums) plus last-exception read/save helpers |
+| [StateMachineException](docs/guru/nicks/commons/statemachine/domain/StateMachineException.md) | Runtime exception thrown when state machine event processing fails               |
 
 #### `org.springframework.statemachine.kryo` — upstream patch
 
-| Class | Purpose |
-|---|---|
+| Class                                                                                                                      | Purpose                                                                 |
+|----------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------|
 | [KryoStateMachineSerialisationService](docs/org/springframework/statemachine/kryo/KryoStateMachineSerialisationService.md) | Patched copy of the upstream Kryo service allowing unregistered classes |
 
 ## AI Tip
 
 Grab a 10% discount on **GLM Coding Plan**.
 
-🚀 Full support for 10+ top coding tools such as Claude Code, Cursor, Cline, Kilo Code, Roo Code, Sweep AI - starting at
-just $3 per month. **[Subscribe now](https://z.ai/subscribe?ic=FQFBJRY7RM)** and take advantage of the limited-time
-offer.
+🚀 Full support for 10+ top coding tools such as Claude Code, Cursor, Cline, Kilo Code, Roo Code.
+**[Subscribe now](https://z.ai/subscribe?ic=FQFBJRY7RM)** and take advantage of the limited-time offer.
 
 ![score](assets/glm47-score.png)
 
